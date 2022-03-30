@@ -51,7 +51,6 @@ class Hello{
 == リンクの確認
 
 === 外部ページへのリンク
-``https://www.google.com/[google]`` +
 https://www.google.com/[google] +
 
 === 同ページ内
