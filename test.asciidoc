@@ -1,0 +1,7 @@
+反映確認
+
+* 色 
+
+[red]#赤#
+
+pass:[<span style="color:#ff0000">赤</span>]
