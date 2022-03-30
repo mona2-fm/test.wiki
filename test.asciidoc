@@ -1,7 +1,60 @@
-反映確認
+:toc:
+:secnums:
+:toclevels: 2
+:toc-title: 目次
 
-* 色 
+= GitHubのWikiにAdocを使った時の確認用
+
+``:secnums:``と``:toclevels:``は無視されている？ +
+``:toclevels:``に関しては項番の割り振りがされないだけで、インデックスの階層としては機能しているっポイ。 +
+
+== 階層1
+
+[[アンカー_1]]
+
+=== 階層2
+ここまでは目次に表示
+
+==== 階層3
+ここは目次に表示されない
+
+== 色の確認
+
+多分反映されない。　+
 
 [red]#赤#
 
 pass:[<span style="color:#ff0000">赤</span>]
+
+== コードブロックの確認
+
+反映されている？ +
+
+[source, xml]
+----
+<properties>
+    <hoge.value> xxx</hoge.value>
+</properties>
+----
+
+[source, java]
+----
+class Hello{
+  public static void main(String[] args){
+    System.out.println("Hello");
+  }
+}
+----
+
+== リンクの確認
+
+=== 外部ページへのリンク
+https://www.google.com/[google] +
+
+=== 同ページ内
+<<_階層1, 階層1>> +
+<<アンカー_1, アンカー_1>> +
+
+=== 同リポジトリ内
+
+
