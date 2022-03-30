@@ -57,4 +57,8 @@ https://www.google.com/[google] +
 
 === 同リポジトリ内
 
+[[ HOME | HOME ]] +
+MediaWikiじゃないとダメっぽい。 +
 
+Adocなので普通に書けばよさそう。 +
+https://github.com/mona2-fm/test/wiki/HOME/[HOME] +
