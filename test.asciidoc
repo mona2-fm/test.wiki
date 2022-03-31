@@ -105,3 +105,47 @@ This is dummy text for example. I just want to make sure it wraps properly, so t
 はげ +
 ああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああ +
 ====
+
+
+== 表のサイズ
+
+うまく調整できん・・・
+
+[cols="10d, 20d, 30d, 40d"]
+|===
+| ヘッダ1 | ヘッダ 2 | ヘッダ 3 | ヘッダ 4
+
+| 値1-1
+| 値1-2
+| 値1-3
+| 値1-4
+
+| 値2-1
+| 値2-2
+| 値2-3
+| 値2-4
+
+|===
+
+[cols="1d, 2d, 3s, 4s"]
+|===
+| ステップ | 手順 | MavenMultiple Projects | MavenSingle Project
+
+| 1.
+| 依存ライブラリを更新
+| Required
+| Required
+
+|===
+
+
+[cols="10d, 45d, 15s, 15s"]
+|===
+| ステップ | 手順 | MavenMultiple Projects | MavenSingle Project
+
+| 2.
+| XXXが管理するYYYの最新化に伴う対応
+| Required by case
+| Required by case
+
+|===
