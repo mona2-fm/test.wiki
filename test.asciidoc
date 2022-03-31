@@ -72,3 +72,20 @@ MediaWikiじゃないとダメっぽい。 +
 
 Adocなので普通に書けばよさそう。 +
 https://github.com/mona2-fm/test/wiki/HOME/[HOME] +
+
+== 注釈
+
+GitHub上ではマークがでないっぽい。
+
+NOTE: ほげ 
+
+TIP: はげ
+
+長いの書いたときはスクロールされるようなので、適切に改行したほうがよさそう。
+
+[NOTE]
+====
+ほげ +
+はげ +
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx +
+====
