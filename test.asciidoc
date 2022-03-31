@@ -81,13 +81,21 @@ NOTE: ほげ
 
 TIP: はげ
 
-長いの書いたときはスクロールされるようなので、適切に改行したほうがよさそう。
+長いの書いたときはスクロールされるようなので、適切に改行したほうがよさそう？ +
+と思ったら、単語が切れていないから折り返されていないだけだった。 +
 
 [NOTE]
 ====
 ほげ +
 はげ +
 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx +
+====
+
+[NOTE]
+====
+ほげ +
+はげ +
+This is dummy text for example. I just want to make sure it wraps properly, so the content is meaningless. DeepL Good luck, Dr.! And then you're missing a few words! I don't know what to write anymore. Patrash, I am so tired.
 ====
 
 
