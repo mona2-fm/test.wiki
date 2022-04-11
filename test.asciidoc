@@ -5,6 +5,10 @@
 
 = GitHubのWikiにAdocを使った時の確認用
 
+[WARNING]
+直接編集する場合は特に気にする必要はないが、ローカルで作業した後にpushする場合、拡張子は``.adoc``じゃなくて``asciidoc``じゃないと無視される。
+
+[TIP]
 ``:secnums:``と``:toclevels:``は無視されている？ +
 ``:toclevels:``に関しては項番の割り振りがされないだけで、インデックスの階層としては機能しているっポイ。 +
 
@@ -152,15 +156,53 @@ This is dummy text for example. I just want to make sure it wraps properly, so t
 
 |===
 
+``width="100%"``を指定しているのに・・・ +
+
+[width="100%"]
+|===
+| 列1 | 列2 | 列3
+
+| ほげ
+| はげ
+| へげ
+
+| xxxxxxxxxxxxxx
+| yyyyyyyyyyyyyyyyyyyyyy
+| zzzzzzzzzzzzzzzzzzzzzzzzzzzz
+
+|===
+
+``25%``とかにしてもきっと変わらんだろうなー
+
+[width="25%"]
+|===
+| 列1 | 列2 | 列3
+
+| ほげ
+| はげ
+| へげ
+
+| xxxxxxxxxxxxxx
+| yyyyyyyyyyyyyyyyyyyyyy
+| zzzzzzzzzzzzzzzzzzzzzzzzzzzz
+
+|===
+
+
+
+
+
+
 == 連続する半角スペース
 
-反映されてる？``A  B  C``
+反映されていない？``A  B  C``（半角スペース2個入れている）
 
+コードブロックだと反映されているっぽい。
 ----
 A  B  C
 ----
 
-しょうがないので、``nbsp``を使う。インライン化してるんだから、そのまま表示しろよ・・・ +
+インラインでスペース2個設定したい場合は``nbsp``を使う。インライン化してるんだから、そのまま表示しろよ・・・ +
 ``A&nbsp;&nbsp;B&nbsp;&nbsp;C``
 
 
